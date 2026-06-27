@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Kapcsolat - Miniwebhely</title>
+</head>
+<body>
+    
+    <header>
+        <h1>Miniwebhely logó</h1>
+        <nav>
+            <a href="index.html">Főoldal</a>
+            <a href="contact.html">Kapcsolat</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Kapcsolatfelvétel</h2>
+            <p>Küld üzenetet az alábbi űrlap segítségével.</p>
+
+            <form action="#" method="post">
+                <div>
+                    <label for="username">Felhasználónév: *</label>
+                    <input type="text" name="username" id="username" required minlength="5">
+                </div>
+
+                <div>
+                    <label for="email">E-mail cím: *</label>
+                    <input type="email" name="email" id="email" autocomplete="email" required>
+                </div>
+
+                <div>
+                    <label for="messange">Üzenet: *</label>
+                    <textarea name="messange" id="messange" rows="5" maxlength="300" placeholder="Ide írhatod az üzenetet." required></textarea>
+                </div>
+
+                <div>
+                    <button type="submit">Küldés</button>
+                </div>
+            </form>
+        </section>
+
+        <section>
+            <p><a href="index.html">Vissza a főoldalra</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Miniwebhely. Minden jog fenntartva.</p>
+    </footer>
+</body>
+</html>
